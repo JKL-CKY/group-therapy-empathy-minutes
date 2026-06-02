@@ -1,0 +1,2 @@
+# group-therapy-empathy-minutes
+团体心理辅导共情纪要全栈系统——前端以花朵绽放表示群体情绪，后端收集情绪手环皮电与心率变异性数据，与librosa语音情感特征对齐，pyannote识别成员，OpenAI生成带情绪标签的感悟摘要，Markdown邮件仅发送带领老师以保护隐私
