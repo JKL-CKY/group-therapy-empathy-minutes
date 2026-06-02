@@ -1,0 +1,25 @@
+{
+  "name": "empathy-garden-frontend",
+  "version": "1.0.0",
+  "description": "团体心理辅导共情纪要 - 花朵绽放情绪可视化",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0",
+    "axios": "^1.6.2",
+    "framer-motion": "^10.16.5",
+    "recharts": "^2.10.3",
+    "date-fns": "^2.30.0",
+    "lucide-react": "^0.294.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.4"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}
